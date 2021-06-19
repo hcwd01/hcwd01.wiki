@@ -47,3 +47,13 @@
 * 다형성 : 동일한 이름의 메서드를 여러 사양으로 정의
 * 정보은닉 : 객체의 일부분만 공개해서 의도하지 않은 동작을 거부함
 * 상속성 : 부모 클래스의 속성과 메서드를 상속받아서 사용
+
+## UML
+
+### 관계
+* 일반화(Generalization)(IS-A)
+* 연관(Association)(HAS-A)
+* 의존(Dependency)(use)
+* 집합,집약(Aggregation)
+* 복합,합성(Composition)
+* 실체화(Realization)
