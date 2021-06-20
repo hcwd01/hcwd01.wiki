@@ -75,6 +75,12 @@
 
     * ### [미들웨어(Middleware)](https://github.com/hcwd01/hcwd01/wiki/%EB%AF%B8%EB%93%A4%EC%9B%A8%EC%96%B4(Middleware))
 
-* ## 배경지식
+# 네트워크
 
-    * ### [디지털 저작권 관리(DRM:Digital Rights Management)](https://github.com/hcwd01/hcwd01/wiki/%EB%94%94%EC%A7%80%ED%84%B8-%EC%A0%80%EC%9E%91%EA%B6%8C-%EA%B4%80%EB%A6%AC(DRM:Digital-Rights-Management))
+* 프로토콜
+
+    * [네트워크 프로토콜](https://github.com/hcwd01/hcwd01/wiki/%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C)
+
+# 배경지식
+
+* ## [디지털 저작권 관리(DRM:Digital Rights Management)](https://github.com/hcwd01/hcwd01/wiki/%EB%94%94%EC%A7%80%ED%84%B8-%EC%A0%80%EC%9E%91%EA%B6%8C-%EA%B4%80%EB%A6%AC(DRM:Digital-Rights-Management))
