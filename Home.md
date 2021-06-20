@@ -1,6 +1,6 @@
 # 공부용 위키
 
-## 디자인 패턴
+[디자인 패턴](https://github.com/hcwd01/hcwd01/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8C%A8%ED%84%B4)
 
 ## 객체지향 프로그래밍(OOP:Object Oriented Programming)
 개체 단위로 프로그램을 해석과 구성, 메시지를 주고받으면서 데이터를 처리함므로 모듈과, 추상화, 캡슐화
