@@ -63,6 +63,8 @@
 
 * ## 표준
 
+    * ### [ISO IEC 9126 소프트웨어 품질 특성](https://github.com/hcwd01/hcwd01/wiki/ISO-IEC-9126-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%ED%92%88%EC%A7%88-%ED%8A%B9%EC%84%B1)
+
 * ## 데이터
 
     * ### [코드 부여 방식](https://github.com/hcwd01/hcwd01/wiki/%EC%BD%94%EB%93%9C-%EB%B6%80%EC%97%AC-%EB%B0%A9%EC%8B%9D)
