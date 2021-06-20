@@ -2,19 +2,9 @@
 
 [디자인 패턴](https://github.com/hcwd01/hcwd01/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8C%A8%ED%84%B4)
 [객체지향 프로그래밍(OOP:Object Oriented Programming)](https://github.com/hcwd01/hcwd01/wiki/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D(OOP:Object-Oriented-Programming))
-
-## UML
+[통합 모델링 언어(UML:Unified Modeling Language)](https://github.com/hcwd01/hcwd01/wiki/%ED%86%B5%ED%95%A9-%EB%AA%A8%EB%8D%B8%EB%A7%81-%EC%96%B8%EC%96%B4(UML:Unified-Modeling-Language))
 
 ## 객체지향 분석 방법론
-
-* Rumbaugh(럼바우) 방법, OMT 방식
-    가장 일방적으로 사용됨, 객체모델, 동적모델, 기능 모델로 순서대로 나누어 분석
-* Booch(부치) 방법
-    유스케이스에서 명사를 식별하고 분석해서 설계의 소스로 사용
-* Coad와 Yourdon 방법
-    E-R다이어그램을 사용
-* Wirfs-Brock 방법
-    분석과 설계의 구분이 없고 명세서를 평가해서 설계작업까지 연속해서 수행
 
 ## 코드 부여 방식
 
