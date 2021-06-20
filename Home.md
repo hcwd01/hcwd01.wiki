@@ -7,10 +7,13 @@
         * [요구사항 검증 방법](https://github.com/hcwd01/hcwd01/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EA%B2%80%EC%A6%9D-%EB%B0%A9%EB%B2%95)
 
     * ### 분석
+        * [데이터 흐름도(DFD:Data Flow Diagram)](https://github.com/hcwd01/hcwd01/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%9D%90%EB%A6%84%EB%8F%84(DFD:Data-Flow-Diagram))
 
     * ### 설계
 
         * [디자인 패턴](https://github.com/hcwd01/hcwd01/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8C%A8%ED%84%B4)
+
+        * [HIPO:Hierarchical Input Process Output](https://github.com/hcwd01/hcwd01/wiki/HIPO:Hierarchical-Input-Process-Output)
 
     * ### 구현
 
@@ -50,12 +53,4 @@
     * ### [성능지표](https://github.com/hcwd01/hcwd01/wiki/%EC%84%B1%EB%8A%A5%EC%A7%80%ED%91%9C)
     * ### [자료사전 기호](https://github.com/hcwd01/hcwd01/wiki/%EC%9E%90%EB%A3%8C%EC%82%AC%EC%A0%84-%EA%B8%B0%ED%98%B8)
 
-
-
-
-
-[HIPO:Hierarchical Input Process Output](https://github.com/hcwd01/hcwd01/wiki/HIPO:Hierarchical-Input-Process-Output)
-
-[UI:User Interface](https://github.com/hcwd01/hcwd01/wiki/UI:User-Interface)
-
-[데이터 흐름도(DFD:Data Flow Diagram)](https://github.com/hcwd01/hcwd01/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%9D%90%EB%A6%84%EB%8F%84(DFD:Data-Flow-Diagram))
+* ## [UI:User Interface](https://github.com/hcwd01/hcwd01/wiki/UI:User-Interface)
