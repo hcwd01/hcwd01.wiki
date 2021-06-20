@@ -54,8 +54,14 @@
 * ## 데이터
 
     * ### [코드 부여 방식](https://github.com/hcwd01/hcwd01/wiki/%EC%BD%94%EB%93%9C-%EB%B6%80%EC%97%AC-%EB%B0%A9%EC%8B%9D)
+
     * ### [성능지표](https://github.com/hcwd01/hcwd01/wiki/%EC%84%B1%EB%8A%A5%EC%A7%80%ED%91%9C)
+
     * ### [자료사전 기호](https://github.com/hcwd01/hcwd01/wiki/%EC%9E%90%EB%A3%8C%EC%82%AC%EC%A0%84-%EA%B8%B0%ED%98%B8)
+
+    * ### 구조
+
+        * [트리](https://github.com/hcwd01/hcwd01/wiki/%ED%8A%B8%EB%A6%AC)
 
 * ## [UI:User Interface](https://github.com/hcwd01/hcwd01/wiki/UI:User-Interface)
 
