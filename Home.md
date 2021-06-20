@@ -14,10 +14,9 @@
 
 [자료사전 기호](https://github.com/hcwd01/hcwd01/wiki/%EC%9E%90%EB%A3%8C%EC%82%AC%EC%A0%84-%EA%B8%B0%ED%98%B8)
 
-## 요구사항 검증 방법
+[요구사항 검증 방법](https://github.com/hcwd01/hcwd01/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EA%B2%80%EC%A6%9D-%EB%B0%A9%EB%B2%95)
 
 ## CASE
-계획 수립에서 부터 요구사항, 설계 개발 유지보수까지 소프트웨어 생명주기 전과정을 자동화할 수 있도록 지원하는 자동화 도구
 
 ## 에자일 방식 개발 방법론 중 XP(eXtreme Programming) 5가치
 * 의사소통
