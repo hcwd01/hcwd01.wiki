@@ -26,9 +26,4 @@
 
 [UI:User Interface](https://github.com/hcwd01/hcwd01/wiki/UI:User-Interface)
 
-## 데이터 흐름도(DFD)
-### 구성
-* 처리(process)
-* 자료흐름(data flow)
-* 자료 저장소(data store)
-* 단말기(terminator)
+[데이터 흐름도(DFD:Data Flow Diagram)](https://github.com/hcwd01/hcwd01/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%9D%90%EB%A6%84%EB%8F%84(DFD:Data-Flow-Diagram))
