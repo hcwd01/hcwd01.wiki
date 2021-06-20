@@ -54,3 +54,7 @@
     * ### [자료사전 기호](https://github.com/hcwd01/hcwd01/wiki/%EC%9E%90%EB%A3%8C%EC%82%AC%EC%A0%84-%EA%B8%B0%ED%98%B8)
 
 * ## [UI:User Interface](https://github.com/hcwd01/hcwd01/wiki/UI:User-Interface)
+
+* ## 유형
+
+    * ### [미들웨어(Middleware)](https://github.com/hcwd01/hcwd01/wiki/%EB%AF%B8%EB%93%A4%EC%9B%A8%EC%96%B4(Middleware))
