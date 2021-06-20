@@ -16,14 +16,9 @@
 
 [요구사항 검증 방법](https://github.com/hcwd01/hcwd01/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EA%B2%80%EC%A6%9D-%EB%B0%A9%EB%B2%95)
 
-## CASE
+[컴퓨터 지원 소프트웨어 공학(CASE:Computer Aided Software Engineering)](https://github.com/hcwd01/hcwd01/wiki/%EC%BB%B4%ED%93%A8%ED%84%B0-%EC%A7%80%EC%9B%90-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B3%B5%ED%95%99(CASE:Computer-Aided-Software-Engineering))
 
 ## 에자일 방식 개발 방법론 중 XP(eXtreme Programming) 5가치
-* 의사소통
-* 단순함
-* 피드백
-* 용기
-* 존중
 
 ## DBMS 분석시 주요 고려사항
 * 가용성
