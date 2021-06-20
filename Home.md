@@ -55,6 +55,10 @@
 
     * ### [데이터베이스 관리 시스템(DBMS:Database Management System)](https://github.com/hcwd01/hcwd01/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EA%B4%80%EB%A6%AC-%EC%8B%9C%EC%8A%A4%ED%85%9C(DBMS:Database-Management-System))
 
+    * ### [인터페이스 구현 검증 도구](https://github.com/hcwd01/hcwd01/wiki/%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4-%EA%B5%AC%ED%98%84-%EA%B2%80%EC%A6%9D-%EB%8F%84%EA%B5%AC)
+
+    * ### [소프트웨어 패키징 도구](https://github.com/hcwd01/hcwd01/wiki/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%ED%8C%A8%ED%82%A4%EC%A7%95-%EB%8F%84%EA%B5%AC)
+
 * ## 표준
 
 * ## 데이터
