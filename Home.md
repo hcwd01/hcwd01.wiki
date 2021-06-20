@@ -1,34 +1,6 @@
 # 공부용 위키
 
-## GoF 디자인 패턴
-
-### 종류
-* 생성 패턴 - 생성방식 결정
-    * Factory method - 컴파일 시점 결정
-    * Singleton
-    * Abstract factory
-    * Builder
-    * Protorype
-* 구조 패턴 - 객체 조직화
-    * Adapter - 컴파일 시점 결정
-    * Bridge
-    * Composite
-    * Decorator
-    * Facade
-    * Fly weight
-    * Proxy
-* 행위 패턴 - 객체 행위 연관
-    * Template method - 컴파일 시점 결정
-    * Interpreter - 컴파일 시점 결정
-    * Iterator
-    * Command
-    * Chain of Responsibility
-    * State
-    * Strategy
-    * Mediator
-    * Memento
-    * Visitor
-    * Observer
+## 디자인 패턴
 
 ## 객체지향 프로그래밍(OOP:Object Oriented Programming)
 개체 단위로 프로그램을 해석과 구성, 메시지를 주고받으면서 데이터를 처리함므로 모듈과, 추상화, 캡슐화
