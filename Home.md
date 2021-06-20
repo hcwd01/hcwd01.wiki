@@ -90,3 +90,6 @@
 # 배경지식
 
 * ## [디지털 저작권 관리(DRM:Digital Rights Management)](https://github.com/hcwd01/hcwd01/wiki/%EB%94%94%EC%A7%80%ED%84%B8-%EC%A0%80%EC%9E%91%EA%B6%8C-%EA%B4%80%EB%A6%AC(DRM:Digital-Rights-Management))
+
+* ## 외계인 코드(Alien Code)
+    아주 오래되거나 참고문서가 없거나 개발자가 없어서 유지보수 작업이 아주 어려운 프로그램
