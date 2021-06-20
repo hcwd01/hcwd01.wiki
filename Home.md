@@ -8,7 +8,7 @@
 
 [객체지향 분석 방법론](https://github.com/hcwd01/hcwd01/wiki/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%EB%B6%84%EC%84%9D-%EB%B0%A9%EB%B2%95%EB%A1%A0)
 
-## 코드 부여 방식
+[코드 부여 방식](https://github.com/hcwd01/hcwd01/wiki/%EC%BD%94%EB%93%9C-%EB%B6%80%EC%97%AC-%EB%B0%A9%EC%8B%9D)
 
 ## 성능지표
 * 응답시간(Response Time) : 사용자 측면에서 요청보낸시점부터 결과가 화면에 보여질 때까지 시간
