@@ -35,6 +35,8 @@
 
         * [소프트웨어 품질](https://github.com/hcwd01/hcwd01/wiki/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%ED%92%88%EC%A7%88)
 
+        * [소프트웨어 형상관리(Configuration Management)](https://github.com/hcwd01/hcwd01/wiki/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%ED%98%95%EC%83%81%EA%B4%80%EB%A6%AC(Configuration-Management))
+
 * ## 패러다임과 모델
 
     * ### [객체지향 프로그래밍(OOP:Object Oriented Programming)](https://github.com/hcwd01/hcwd01/wiki/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D(OOP:Object-Oriented-Programming))
