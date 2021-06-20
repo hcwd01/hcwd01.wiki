@@ -1,4 +1,4 @@
-### 관계
+# 관계
 * 일반화(Generalization)(IS-A)
 * 연관(Association)(HAS-A)
 * 의존(Dependency)(use)
