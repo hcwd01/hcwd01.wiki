@@ -1,26 +1,58 @@
-# 공부용 위키
+# SW 개발 정보 위키
 
-[디자인 패턴](https://github.com/hcwd01/hcwd01/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8C%A8%ED%84%B4)
+* ## 개발 활동
 
-[객체지향 프로그래밍(OOP:Object Oriented Programming)](https://github.com/hcwd01/hcwd01/wiki/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D(OOP:Object-Oriented-Programming))
+    * ### 요구사항
 
-[통합 모델링 언어(UML:Unified Modeling Language)](https://github.com/hcwd01/hcwd01/wiki/%ED%86%B5%ED%95%A9-%EB%AA%A8%EB%8D%B8%EB%A7%81-%EC%96%B8%EC%96%B4(UML:Unified-Modeling-Language))
+        * [요구사항 검증 방법](https://github.com/hcwd01/hcwd01/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EA%B2%80%EC%A6%9D-%EB%B0%A9%EB%B2%95)
 
-[객체지향 분석 방법론](https://github.com/hcwd01/hcwd01/wiki/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%EB%B6%84%EC%84%9D-%EB%B0%A9%EB%B2%95%EB%A1%A0)
+    * ### 분석
 
-[코드 부여 방식](https://github.com/hcwd01/hcwd01/wiki/%EC%BD%94%EB%93%9C-%EB%B6%80%EC%97%AC-%EB%B0%A9%EC%8B%9D)
+    * ### 설계
 
-[성능지표](https://github.com/hcwd01/hcwd01/wiki/%EC%84%B1%EB%8A%A5%EC%A7%80%ED%91%9C)
+        * [디자인 패턴](https://github.com/hcwd01/hcwd01/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8C%A8%ED%84%B4)
 
-[자료사전 기호](https://github.com/hcwd01/hcwd01/wiki/%EC%9E%90%EB%A3%8C%EC%82%AC%EC%A0%84-%EA%B8%B0%ED%98%B8)
+    * ### 구현
 
-[요구사항 검증 방법](https://github.com/hcwd01/hcwd01/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EA%B2%80%EC%A6%9D-%EB%B0%A9%EB%B2%95)
+    * ### 테스트
 
-[컴퓨터 지원 소프트웨어 공학(CASE:Computer Aided Software Engineering)](https://github.com/hcwd01/hcwd01/wiki/%EC%BB%B4%ED%93%A8%ED%84%B0-%EC%A7%80%EC%9B%90-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B3%B5%ED%95%99(CASE:Computer-Aided-Software-Engineering))
+    * ### 배포
 
-[애자일(Agile)](https://github.com/hcwd01/hcwd01/wiki/%EC%95%A0%EC%9E%90%EC%9D%BC(Agile))
+    * ### 유지보수
 
-[데이터베이스 관리 시스템(DBMS:Database Management System)](https://github.com/hcwd01/hcwd01/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EA%B4%80%EB%A6%AC-%EC%8B%9C%EC%8A%A4%ED%85%9C(DBMS:Database-Management-System))
+* ## 패러다임과 모델
+
+    * ### [객체지향 프로그래밍(OOP:Object Oriented Programming)](https://github.com/hcwd01/hcwd01/wiki/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D(OOP:Object-Oriented-Programming))
+
+    * ### [객체지향 분석 방법론](https://github.com/hcwd01/hcwd01/wiki/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%EB%B6%84%EC%84%9D-%EB%B0%A9%EB%B2%95%EB%A1%A0)
+
+    * ### [통합 모델링 언어(UML:Unified Modeling Language)](https://github.com/hcwd01/hcwd01/wiki/%ED%86%B5%ED%95%A9-%EB%AA%A8%EB%8D%B8%EB%A7%81-%EC%96%B8%EC%96%B4(UML:Unified-Modeling-Language))
+
+    * ### [애자일(Agile)](https://github.com/hcwd01/hcwd01/wiki/%EC%95%A0%EC%9E%90%EC%9D%BC(Agile))
+
+* ## 방법론과 프레임워크
+
+* ## 지원 분야
+
+    * ### [컴퓨터 지원 소프트웨어 공학(CASE:Computer Aided Software Engineering)](https://github.com/hcwd01/hcwd01/wiki/%EC%BB%B4%ED%93%A8%ED%84%B0-%EC%A7%80%EC%9B%90-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B3%B5%ED%95%99(CASE:Computer-Aided-Software-Engineering))
+
+* ## 실행
+
+* ## 도구
+
+    * ### [데이터베이스 관리 시스템(DBMS:Database Management System)](https://github.com/hcwd01/hcwd01/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EA%B4%80%EB%A6%AC-%EC%8B%9C%EC%8A%A4%ED%85%9C(DBMS:Database-Management-System))
+
+* ## 표준
+
+* ## 데이터
+
+    * ### [코드 부여 방식](https://github.com/hcwd01/hcwd01/wiki/%EC%BD%94%EB%93%9C-%EB%B6%80%EC%97%AC-%EB%B0%A9%EC%8B%9D)
+    * ### [성능지표](https://github.com/hcwd01/hcwd01/wiki/%EC%84%B1%EB%8A%A5%EC%A7%80%ED%91%9C)
+    * ### [자료사전 기호](https://github.com/hcwd01/hcwd01/wiki/%EC%9E%90%EB%A3%8C%EC%82%AC%EC%A0%84-%EA%B8%B0%ED%98%B8)
+
+
+
+
 
 [HIPO:Hierarchical Input Process Output](https://github.com/hcwd01/hcwd01/wiki/HIPO:Hierarchical-Input-Process-Output)
 
