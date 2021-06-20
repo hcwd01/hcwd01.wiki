@@ -23,6 +23,8 @@
 
         * [명세 기반 기법](https://github.com/hcwd01/hcwd01/wiki/%EB%AA%85%EC%84%B8-%EA%B8%B0%EB%B0%98-%EA%B8%B0%EB%B2%95)
 
+        * [인수테스트](https://github.com/hcwd01/hcwd01/wiki/%EC%9D%B8%EC%88%98%ED%85%8C%EC%8A%A4%ED%8A%B8)
+
     * ### 배포
 
     * ### 유지보수
