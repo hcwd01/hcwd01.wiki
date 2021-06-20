@@ -18,25 +18,13 @@
 
 [컴퓨터 지원 소프트웨어 공학(CASE:Computer Aided Software Engineering)](https://github.com/hcwd01/hcwd01/wiki/%EC%BB%B4%ED%93%A8%ED%84%B0-%EC%A7%80%EC%9B%90-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B3%B5%ED%95%99(CASE:Computer-Aided-Software-Engineering))
 
-## 에자일 방식 개발 방법론 중 XP(eXtreme Programming) 5가치
+[애자일(Agile)](https://github.com/hcwd01/hcwd01/wiki/%EC%95%A0%EC%9E%90%EC%9D%BC(Agile))
 
-## DBMS 분석시 주요 고려사항
-* 가용성
-* 성능
-* 상호호환성
-* 구축비용
+[데이터베이스 관리 시스템(DBMS:Database Management System)](https://github.com/hcwd01/hcwd01/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EA%B4%80%EB%A6%AC-%EC%8B%9C%EC%8A%A4%ED%85%9C(DBMS:Database-Management-System))
 
-## HIPO(Hierarchy Input Process Output)
-시스템 분석용 디자인 도구 및 문서화 기법, 모듈들을 계층적으로 표시하고 문서화함, 모듈을 계층적으로 나타낸 도표
-* 가시적 도표 : 시스템 전체의 기능과 흐름
-* 총체적 도표 : 기능의 입력, 처리, 출력
-* 세부적 도표 : 기능의 기본 요소들
+[HIPO:Hierarchical Input Process Output](https://github.com/hcwd01/hcwd01/wiki/HIPO:Hierarchical-Input-Process-Output)
 
-## UI 설계원칙
-* 직관성 : 쉽게 이해
-* 유효성 : 목적 달성
-* 학습성 : 쉽게 학습
-* 유연성 : 기능 달성과 오류 최소
+[UI:User Interface](https://github.com/hcwd01/hcwd01/wiki/UI:User-Interface)
 
 ## 데이터 흐름도(DFD)
 ### 구성
