@@ -21,6 +21,8 @@
 
     * ### 테스트
 
+        * [명세 기반 기법](https://github.com/hcwd01/hcwd01/wiki/%EB%AA%85%EC%84%B8-%EA%B8%B0%EB%B0%98-%EA%B8%B0%EB%B2%95)
+
     * ### 배포
 
     * ### 유지보수
