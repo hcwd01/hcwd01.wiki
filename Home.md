@@ -51,8 +51,6 @@
 
     * ### [컴퓨터 지원 소프트웨어 공학(CASE:Computer Aided Software Engineering)](https://github.com/hcwd01/hcwd01/wiki/%EC%BB%B4%ED%93%A8%ED%84%B0-%EC%A7%80%EC%9B%90-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B3%B5%ED%95%99(CASE:Computer-Aided-Software-Engineering))
 
-* ## 실행
-
 * ## 도구
 
     * ### [데이터베이스 관리 시스템(DBMS:Database Management System)](https://github.com/hcwd01/hcwd01/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EA%B4%80%EB%A6%AC-%EC%8B%9C%EC%8A%A4%ED%85%9C(DBMS:Database-Management-System))
@@ -76,3 +74,7 @@
 * ## 유형
 
     * ### [미들웨어(Middleware)](https://github.com/hcwd01/hcwd01/wiki/%EB%AF%B8%EB%93%A4%EC%9B%A8%EC%96%B4(Middleware))
+
+* ## 배경지식
+
+    * ### [디지털 저작권 관리(DRM:Digital Rights Management)](https://github.com/hcwd01/hcwd01/wiki/%EB%94%94%EC%A7%80%ED%84%B8-%EC%A0%80%EC%9E%91%EA%B6%8C-%EA%B4%80%EB%A6%AC(DRM:Digital-Rights-Management))
