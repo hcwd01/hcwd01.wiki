@@ -1,10 +1,12 @@
 # 공부용 위키
 
 [디자인 패턴](https://github.com/hcwd01/hcwd01/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8C%A8%ED%84%B4)
+
 [객체지향 프로그래밍(OOP:Object Oriented Programming)](https://github.com/hcwd01/hcwd01/wiki/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D(OOP:Object-Oriented-Programming))
+
 [통합 모델링 언어(UML:Unified Modeling Language)](https://github.com/hcwd01/hcwd01/wiki/%ED%86%B5%ED%95%A9-%EB%AA%A8%EB%8D%B8%EB%A7%81-%EC%96%B8%EC%96%B4(UML:Unified-Modeling-Language))
 
-## 객체지향 분석 방법론
+[객체지향 분석 방법론](https://github.com/hcwd01/hcwd01/wiki/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%EB%B6%84%EC%84%9D-%EB%B0%A9%EB%B2%95%EB%A1%A0)
 
 ## 코드 부여 방식
 
