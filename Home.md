@@ -14,6 +14,7 @@
         * [디자인 패턴](https://github.com/hcwd01/hcwd01/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8C%A8%ED%84%B4)
 
         * [HIPO:Hierarchical Input Process Output](https://github.com/hcwd01/hcwd01/wiki/HIPO:Hierarchical-Input-Process-Output)
+        * [공통 모듈(Common Module)](https://github.com/hcwd01/hcwd01/wiki/%EA%B3%B5%ED%86%B5-%EB%AA%A8%EB%93%88(Common-Module))
 
     * ### 구현
 
