@@ -9,6 +9,7 @@
 * ## 데이터 질의어(DQL) : 검색
     * ### SELECT
 * ## 데이터 조작어(DML) : 데이터 추가, 수정, 삭제
+    * ### SELECT : DQL 참조
     * ### INSERT
     * ### UPDATE
     * ### DELETE
