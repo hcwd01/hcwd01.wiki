@@ -111,6 +111,8 @@
             * Division : ÷
                 두번째 피연산자의 속성들을 가지는 첫번째 피연산자의 속성들을 획득하는 연산
 
+    * ### [분산 데이터베이스](https://github.com/hcwd01/hcwd01/wiki/%EB%B6%84%EC%82%B0-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4)
+
     * ### [데이터베이스 설계](https://github.com/hcwd01/hcwd01/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%84%A4%EA%B3%84)
 
     * ### [SQL:Structured Query Language](https://github.com/hcwd01/hcwd01/wiki/SQL:Structured-Query-Language)
