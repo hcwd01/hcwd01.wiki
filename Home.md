@@ -76,6 +76,8 @@
 
 * ## [데이터 무결성(Data Integrity)](https://github.com/hcwd01/hcwd01/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AC%B4%EA%B2%B0%EC%84%B1(Data-Integrity))
 
+* ## [ER 모델](https://github.com/hcwd01/hcwd01/wiki/ER-%EB%AA%A8%EB%8D%B8)
+
 * ## 구조
 
     * ### [트리](https://github.com/hcwd01/hcwd01/wiki/%ED%8A%B8%EB%A6%AC)
