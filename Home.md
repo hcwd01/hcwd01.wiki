@@ -18,6 +18,8 @@
 
         * [공통 모듈(Common Module)](https://github.com/hcwd01/hcwd01/wiki/%EA%B3%B5%ED%86%B5-%EB%AA%A8%EB%93%88(Common-Module))
 
+        * [결합도와 응집도](https://github.com/hcwd01/hcwd01/wiki/%EA%B2%B0%ED%95%A9%EB%8F%84%EC%99%80-%EC%9D%91%EC%A7%91%EB%8F%84)
+
     * ### 구현
 
     * ### 테스트
