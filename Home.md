@@ -166,11 +166,15 @@
 
 * ## [미들웨어(Middleware)](https://github.com/hcwd01/hcwd01/wiki/%EB%AF%B8%EB%93%A4%EC%9B%A8%EC%96%B4(Middleware))
 
+* ## 펌웨어
+
 # 네트워크
 
 * 프로토콜
 
     * [네트워크 프로토콜](https://github.com/hcwd01/hcwd01/wiki/%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C)
+
+# 운영체제(OS:Operating System)
 
 # 배경지식
 
@@ -180,3 +184,6 @@
     아주 오래되거나 참고문서가 없거나 개발자가 없어서 유지보수 작업이 아주 어려운 프로그램
 
 * ## [엔터프라이즈 애플리케이션 통합(EAI:Enterprise Application Integration)](https://github.com/hcwd01/hcwd01/wiki/%EC%97%94%ED%84%B0%ED%94%84%EB%9D%BC%EC%9D%B4%EC%A6%88-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%ED%86%B5%ED%95%A9(EAI:Enterprise-Application-Integration))
+
+* ## 쉘(Shell)
+    명령어 해석기, 시스템과 사용자간의 인터페이스, 여러 종류의 쉘이 있음
