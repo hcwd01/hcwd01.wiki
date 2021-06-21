@@ -76,6 +76,8 @@
 
 * ## [정규화](https://github.com/hcwd01/hcwd01/wiki/%EC%A0%95%EA%B7%9C%ED%99%94)
 
+* ## [데이터 무결성(Data Integrity)](https://github.com/hcwd01/hcwd01/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AC%B4%EA%B2%B0%EC%84%B1(Data-Integrity))
+
 * ## [SQL:Structured Query Language](https://github.com/hcwd01/hcwd01/wiki/SQL:Structured-Query-Language)
 
 * ## 구조
