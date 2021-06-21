@@ -100,3 +100,5 @@
 
 * ## 외계인 코드(Alien Code)
     아주 오래되거나 참고문서가 없거나 개발자가 없어서 유지보수 작업이 아주 어려운 프로그램
+
+* ## [엔터프라이즈 애플리케이션 통합(EAI:Enterprise Application Integration)](https://github.com/hcwd01/hcwd01/wiki/%EC%97%94%ED%84%B0%ED%94%84%EB%9D%BC%EC%9D%B4%EC%A6%88-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%ED%86%B5%ED%95%A9(EAI:Enterprise-Application-Integration))
