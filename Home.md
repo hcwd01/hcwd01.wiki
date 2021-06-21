@@ -174,6 +174,18 @@
 
     * [네트워크 프로토콜](https://github.com/hcwd01/hcwd01/wiki/%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C)
 
+    * 네트워크 전송 계층
+
+        * 5, 6, 7
+
+        * 4 전송계층(Transport) : TCP, UDP
+
+        * 3 네트워크계층(Network) : IP, ARP, ICMP
+
+        * 2 데이터링크계층(Data link) : PPP, SLIP, Ethernet
+
+        * 1 물리계층(Physical)
+
 # 운영체제(OS:Operating System)
 
 # 배경지식
