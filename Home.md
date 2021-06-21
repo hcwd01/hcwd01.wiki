@@ -84,11 +84,20 @@
 
 * ## 데이터베이스
 
+    * ### 뷰 : 허용된 자료만 제한적으로 보여주기위한 가상의 테이블
+
     * ### [데이터베이스 설계](https://github.com/hcwd01/hcwd01/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%84%A4%EA%B3%84)
 
     * ### [SQL:Structured Query Language](https://github.com/hcwd01/hcwd01/wiki/SQL:Structured-Query-Language)
 
     * ### [정규화](https://github.com/hcwd01/hcwd01/wiki/%EC%A0%95%EA%B7%9C%ED%99%94)
+
+    * ### 병행제어
+
+        * 트랜잭션 : 독립적으로, 병행적으로 처리가 되는 작업 단위
+
+        * 로킹(Locking) : 트랜잭션에 사용되는 데이터를 다른 트랜잭션이 접근하지 못하게 하는 것
+            로킹의 단위로 데이터베이스, 테이블, 레코드, 필드 등이 사용되고 단위가 작을 수록 관리가 복잡해져서 오버헤드가 증가되지만 공유성은 증가됨
 
 # 알고리즘
 
