@@ -74,6 +74,8 @@
 
 * ## [자료사전 기호](https://github.com/hcwd01/hcwd01/wiki/%EC%9E%90%EB%A3%8C%EC%82%AC%EC%A0%84-%EA%B8%B0%ED%98%B8)
 
+* ## [정규화](https://github.com/hcwd01/hcwd01/wiki/%EC%A0%95%EA%B7%9C%ED%99%94)
+
 * ## 구조
 
     * ### [트리](https://github.com/hcwd01/hcwd01/wiki/%ED%8A%B8%EB%A6%AC)
