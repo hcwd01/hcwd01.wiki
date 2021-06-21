@@ -36,6 +36,8 @@
 
         * [소프트웨어 품질](https://github.com/hcwd01/hcwd01/wiki/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%ED%92%88%EC%A7%88)
 
+        * [성능지표](https://github.com/hcwd01/hcwd01/wiki/%EC%84%B1%EB%8A%A5%EC%A7%80%ED%91%9C)
+
         * [소프트웨어 형상관리(Configuration Management)](https://github.com/hcwd01/hcwd01/wiki/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%ED%98%95%EC%83%81%EA%B4%80%EB%A6%AC(Configuration-Management))
 
 * ## 패러다임과 모델
@@ -70,19 +72,21 @@
 
 * ## [코드 부여 방식](https://github.com/hcwd01/hcwd01/wiki/%EC%BD%94%EB%93%9C-%EB%B6%80%EC%97%AC-%EB%B0%A9%EC%8B%9D)
 
-* ## [성능지표](https://github.com/hcwd01/hcwd01/wiki/%EC%84%B1%EB%8A%A5%EC%A7%80%ED%91%9C)
-
 * ## [자료사전 기호](https://github.com/hcwd01/hcwd01/wiki/%EC%9E%90%EB%A3%8C%EC%82%AC%EC%A0%84-%EA%B8%B0%ED%98%B8)
 
-* ## [정규화](https://github.com/hcwd01/hcwd01/wiki/%EC%A0%95%EA%B7%9C%ED%99%94)
-
 * ## [데이터 무결성(Data Integrity)](https://github.com/hcwd01/hcwd01/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AC%B4%EA%B2%B0%EC%84%B1(Data-Integrity))
-
-* ## [SQL:Structured Query Language](https://github.com/hcwd01/hcwd01/wiki/SQL:Structured-Query-Language)
 
 * ## 구조
 
     * ### [트리](https://github.com/hcwd01/hcwd01/wiki/%ED%8A%B8%EB%A6%AC)
+
+* ## 데이터베이스
+
+    * ### [데이터베이스 설계](https://github.com/hcwd01/hcwd01/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%84%A4%EA%B3%84)
+
+    * ### [SQL:Structured Query Language](https://github.com/hcwd01/hcwd01/wiki/SQL:Structured-Query-Language)
+
+    * ### [정규화](https://github.com/hcwd01/hcwd01/wiki/%EC%A0%95%EA%B7%9C%ED%99%94)
 
 # 알고리즘
 
