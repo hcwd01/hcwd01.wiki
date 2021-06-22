@@ -204,6 +204,12 @@
 
     * ### 프로세스(Process)
         * 사용자가 인식하는 프로그램
+        * 주요 상태
+            * 생성(New, Create)
+            * 준비(Ready)
+            * 수행(Running, Excute)
+            * 대기(Wait)
+            * 종료(Exit, Complete, Terminated)
 
     * ### 스레드(Thread)
         * CPU가 수행하는 프로그램 단위
