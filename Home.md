@@ -211,6 +211,10 @@
             * 발견(Detection) : 교착상태를 검사
             * 회복(Recovery) : 프로세스를 순차적으로 제거
 
+* ## 스케줄링
+
+    * ### HRN(Highest Response-Ratio Next : 우선순위=(대기시간+서비스시간)/서비스시간, 높은것부터 처리됨
+
 # 배경지식
 
 * ## [디지털 저작권 관리(DRM:Digital Rights Management)](https://github.com/hcwd01/hcwd01/wiki/%EB%94%94%EC%A7%80%ED%84%B8-%EC%A0%80%EC%9E%91%EA%B6%8C-%EA%B4%80%EB%A6%AC(DRM:Digital-Rights-Management))
