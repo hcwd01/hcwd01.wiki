@@ -70,6 +70,8 @@
 
 * ## [ISO IEC 9126 소프트웨어 품질 특성](https://github.com/hcwd01/hcwd01/wiki/ISO-IEC-9126-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%ED%92%88%EC%A7%88-%ED%8A%B9%EC%84%B1)
 
+* ## [IEEE 802.11 무선 근거리 통신망(Local Area Network)](https://github.com/hcwd01/hcwd01/wiki/IEEE-802.11-%EB%AC%B4%EC%84%A0-%EA%B7%BC%EA%B1%B0%EB%A6%AC-%ED%86%B5%EC%8B%A0%EB%A7%9D(Local-Area-Network))
+
 # 데이터
 
 * ## [코드 부여 방식](https://github.com/hcwd01/hcwd01/wiki/%EC%BD%94%EB%93%9C-%EB%B6%80%EC%97%AC-%EB%B0%A9%EC%8B%9D)
@@ -189,6 +191,25 @@
         * 1 물리계층(Physical)
 
 # 운영체제(OS:Operating System)
+* 연산장치나 저장장치등 여러 자원을 제어해주고 사용자의 애플리케이션환경을 제공해주는 프로그램
+
+* ## 다중 프로그래밍 시스템
+
+    * ### 프로세스(Process)
+        * 사용자가 인식하는 프로그램
+
+    * ### 스레드(Thread)
+        * CPU가 수행하는 프로그램 단위
+
+    * ### 교착(Deadrock)
+        * 프로세스가 다른 프로세스의 자원을 무한 대기하는 상태
+
+        * 해결방안
+
+            * 예방(Prevention) : 비 선점 조건 및 환형 대기조건의 부정
+            * 회피(Avoidance) : 자원 할당전 안정 상태로 남아있게 되는지 검사하는 은행가 알고리즘 등 여러 알고리즘 사용
+            * 발견(Detection) : 교착상태를 검사
+            * 회복(Recovery) : 프로세스를 순차적으로 제거
 
 # 배경지식
 
