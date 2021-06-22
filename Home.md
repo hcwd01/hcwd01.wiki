@@ -225,6 +225,10 @@
 
     * ### HRN(Highest Response-Ratio Next : 우선순위=(대기시간+서비스시간)/서비스시간, 높은것부터 처리됨
 
+* ## 페이징
+
+    * ### 페이지 참조열에 대해 페이지 교체 기법으로 선입선출을 적용한경우 가장 오래된 페이지 프레임이 교체됨(페이지 프레임 인덱스가 아님)
+
 # 배경지식
 
 * ## [디지털 저작권 관리(DRM:Digital Rights Management)](https://github.com/hcwd01/hcwd01/wiki/%EB%94%94%EC%A7%80%ED%84%B8-%EC%A0%80%EC%9E%91%EA%B6%8C-%EA%B4%80%EB%A6%AC(DRM:Digital-Rights-Management))
