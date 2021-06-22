@@ -191,15 +191,26 @@
 
     * 네트워크 전송 계층
 
-        * 5, 6, 7
+        * 7 응용 계층(Application)
+            * 사용자와 네트워크간 응용 서비스 연결
 
-        * 4 전송계층(Transport) : TCP, UDP
+        * 6 표현 계층(Presentation)
+            * 데이터의 형식 설정과 부호 교환, 암호화, 해독
 
-        * 3 네트워크계층(Network) : IP, ARP, ICMP
+        * 5 세션 계층(Session)
+            * 응용 프로세스 간의 연결 접속 및 동기 제어
 
-        * 2 데이터링크계층(Data link) : PPP, SLIP, Ethernet
+        * 4 전송 계층(Transport) : TCP, UDP
+            * 논리적인 통신 서비스 제공, 오류 검출과 복구, 흐름 제어
 
-        * 1 물리계층(Physical)
+        * 3 네트워크 계층(Network) : IP, ARP, ICMP
+            * 단말 간 데이터 전송을 위한 통신경로 선택
+
+        * 2 데이터링크 계층(Data link) : PPP, SLIP, Ethernet
+            * 인접 시스템간 데이터 전송, 오류 제어
+
+        * 1 물리 계층(Physical)
+            * 통신 회선
 
 # 운영체제(OS:Operating System)
 * 연산장치나 저장장치등 여러 자원을 제어해주고 사용자의 애플리케이션환경을 제공해주는 프로그램
