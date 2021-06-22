@@ -52,6 +52,16 @@
 
     * ### [애자일(Agile)](https://github.com/hcwd01/hcwd01/wiki/%EC%95%A0%EC%9E%90%EC%9D%BC(Agile))
 
+    * ### CMM:Capability Maturity Model
+
+        * 모델의 레벨
+
+            * 초기 단계(initial) : 프로세스 없음
+            * 관리 단계(managed) : 규칙화된 프로세스, 기본적인 프로젝트 관리 체계
+            * 정의 단계(defined) : 표준화된 프로세스, 조직 차원의 표준 프로세스를 통한 프로젝트 지원
+            * 정량적 관리 단계(quantitatively managed) : 에측가능한 프로세스, 정략적으로 프로세스가 측정/통제됨
+            * 최적화 단계(optimizing) : 지속적 개선 프로세스
+
 * ## 방법론과 프레임워크
 
 * ## 지원 분야
