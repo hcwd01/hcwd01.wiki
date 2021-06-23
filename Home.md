@@ -50,6 +50,9 @@
 
     * ### [통합 모델링 언어(UML:Unified Modeling Language)](https://github.com/hcwd01/hcwd01/wiki/%ED%86%B5%ED%95%A9-%EB%AA%A8%EB%8D%B8%EB%A7%81-%EC%96%B8%EC%96%B4(UML:Unified-Modeling-Language))
 
+    * ### 나선형 모델
+        * 폭포수와 프로토타입 모델에 위험분석을 추가한 모델
+
     * ### [애자일(Agile)](https://github.com/hcwd01/hcwd01/wiki/%EC%95%A0%EC%9E%90%EC%9D%BC(Agile))
 
     * ### CMM:Capability Maturity Model
