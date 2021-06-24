@@ -14,3 +14,15 @@
 * 다형성 : 동일한 이름의 메서드를 여러 사양으로 정의
 * 정보은닉 : 객체의 일부분만 공개해서 의도하지 않은 동작을 거부함
 * 상속성 : 부모 클래스의 속성과 메서드를 상속받아서 사용
+
+# 원칙
+* 단일 책임 원칙(SRP:Single Responsibility Principle)
+    * 클래스는 각각 하나의 책임만 가져야한다
+* 개방 폐쇠 원칙(OCP:Open Close Principle)
+    * 확장에는 열려있고 수정에는 닫혀있어야한다
+* 리스코프 치환 원칙(LSP:Liskov Substitution Principle)
+    * 자식클래스는 부모클래스를 대체할 수 있어야한다
+* 인터페이스 분리 원칙(ISP:Interface Segregation Principle)
+    * 하나의 인터페이스보다 목적에 맞는 여러 인터페이스가 있어야한다
+* 의존 역전 원칙(DIP:Dependency Inversion Principle)
+    * 변화가 없는것에 의존해야한다
