@@ -191,6 +191,16 @@
 
 * ## [알고리즘 시간 복잡도](https://github.com/hcwd01/hcwd01/wiki/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EC%8B%9C%EA%B0%84-%EB%B3%B5%EC%9E%A1%EB%8F%84)
 
+* ## 알고리즘 설계 기법
+
+    * ### 분할 정복(Divide and Conquer)
+
+    * ### 동적 계획법(Dynamic Programming)
+
+    * ### 탐욕법(Greedy Algorithm)
+
+    * ### 백트랙킹(Backtracking)
+
 # [UI:User Interface](https://github.com/hcwd01/hcwd01/wiki/UI:User-Interface)
 
 # 유형
