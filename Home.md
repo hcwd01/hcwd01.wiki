@@ -4,6 +4,8 @@
 
     * ### 요구사항
 
+        * [요구공학](https://github.com/hcwd01/hcwd01/wiki/%EC%9A%94%EA%B5%AC%EA%B3%B5%ED%95%99)
+
         * [요구사항 검증 방법](https://github.com/hcwd01/hcwd01/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EA%B2%80%EC%A6%9D-%EB%B0%A9%EB%B2%95)
 
     * ### 분석
